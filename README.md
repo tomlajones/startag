@@ -103,3 +103,7 @@ Download the folder in Finder first if you want those tagged, or set `skip_cloud
 ## Thanks
 
 If you use this and something breaks, or your camera writes its ratings somewhere I haven't thought of, open an issue and tell me about it. A sample file is worth a thousand words.
+
+## License
+
+MIT. Do what you like with it.
